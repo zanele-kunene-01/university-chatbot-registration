@@ -1,0 +1,11 @@
+Flask
+requests
+gunicorn
+sqlalchemy
+psycopg2-binary
+joblib
+scikit-learn
+python-dotenv
+Flask-Limiter
+
+

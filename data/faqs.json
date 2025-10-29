@@ -1,0 +1,15 @@
+{
+  "registration": {
+    "question": "How to register?",
+    "answer": "To register: 1) Log into the student portal; 2) Upload required documents; 3) Pay the minimum registration fee."
+  },
+  "fees": {
+    "question": "Fees and deadlines",
+    "answer": "Registration closes on 30 March. Minimum fee: R1,500."
+  },
+  "documents": {
+    "question": "What documents are required?",
+    "answer": "Certified ID, Matric certificate, Proof of residence, Proof of payment."
+  }
+}
+
